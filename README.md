@@ -130,7 +130,3 @@ This experiment uses [jsPsych](https://www.jspsych.org/) to assess metacognitive
   Update the SONA/Prolific parameters and redirect links as needed for your study environment.
 
 ---
-
-## Contact
-
-For further questions or issues regarding the experiment setup, please contact the experiment administrator.
