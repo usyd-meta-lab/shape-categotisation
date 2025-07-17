@@ -341,7 +341,7 @@ const cat_trial = {
       ],
       // Only show confidence ratings when feedback is off and ratings are enabled.
       conditional_function: function() {
-        return (!provide_feedback && ratings_on);
+        return (provide_feedback && ratings_on);
       }
     },
 
